@@ -29,22 +29,26 @@ A small group of products consistently underperform. Green beans, Green tea, and
 Run marketing campaigns during the identified slow time slots (opening and closing).
 Prioritize inventory and prep capacity for the best-selling products, especially through the morning rush.
 Promote (or reassess) the lowest-performing products to determine whether the issue is low awareness or genuinely low demand.
-Next Steps
+
+**Next Steps**
 Automate daily sales reporting so the dashboard reflects current performance without manual exports.
+
 Extend the analysis to compare performance across Bright Coffee Shop's three locations (Astoria, Hell's Kitchen, Lower Manhattan).
+
 Design loyalty programs around the identified peak and slow time slots to help smooth demand across the day.
 
 
 **Tools Used**
-Miro  — project planning, architecture diagramming, and insight mapping
-Canva - Project gantt chart
-Databricks (SQL) — data ingestion, cleaning, transformation, and aggregation
-Microsoft Excel — formula-driven summary tables, pivot-style analysis, and charts
-Lovable.ai — live, interactive web dashboard
-Power BI / Databricks  — alternative dashboard build paths for the same visuals
-Looker studio - Create an alternative dashboard
-Microsoft PowerPoint — final CEO-facing presentation
-PDF — exported analytics report summarizing insights, recommendations, and next steps
+*Miro*  — project planning, architecture diagramming, and insight mapping.
+*Canva* - Project gantt chart.
+*Databricks (SQL)* — data ingestion, cleaning, transformation, and aggregation.
+*Microsoft Excel* — formula-driven summary tables, pivot-style analysis, and charts.
+*Lovable.ai* — live, interactive web dashboard.
+**Power BI / Databricks* — alternative dashboard build paths for the same visuals.
+*Looker studio* - Create an alternative dashboard.
+*Microsoft PowerPoint* — final CEO-facing presentation.
+*PDF* — exported analytics report summarizing insights, recommendations, and next steps.
+
 Author
 
 Kagiso Matenchi — Junior Data Analyst
